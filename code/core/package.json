@@ -536,7 +536,7 @@
     "p-limit": "^6.2.0",
     "package-manager-detector": "^1.1.0",
     "picocolors": "^1.1.0",
-    "picomatch": "^2.3.0",
+    "picomatch": "^2.3.2",
     "picoquery": "^1.4.0",
     "polished": "^4.2.2",
     "polka": "^1.0.0-next.28",
