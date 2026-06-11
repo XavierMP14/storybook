@@ -205,12 +205,12 @@
     "sort-package-json": "^2.14.0",
     "storybook": "workspace:^",
     "storybook-addon-pseudo-states": "workspace:*",
-    "svelte": "^5.0.0-next.268",
+    "svelte": "^5.55.7",
     "ts-dedent": "^2.0.0",
     "typescript": "^5.8.3",
-    "vite": "^6.2.5",
+    "vite": "^6.4.2",
     "vite-plugin-inspect": "^11.0.0",
-    "vitest": "^3.2.4",
+    "vitest": "^3.2.6",
     "wait-on": "^8.0.3"
   },
   "dependenciesMeta": {
