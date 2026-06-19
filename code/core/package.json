@@ -445,7 +445,7 @@
     "esbuild-register": "^3.5.0",
     "recast": "^0.23.5",
     "semver": "^7.6.2",
-    "ws": "^8.18.0"
+    "ws": "^8.21.0"
   },
   "devDependencies": {
     "@aw-web-design/x-default-browser": "1.4.126",
