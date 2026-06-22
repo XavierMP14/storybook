@@ -445,7 +445,7 @@
     "esbuild-register": "^3.5.0",
     "recast": "^0.23.5",
     "semver": "^7.6.2",
-    "ws": "^8.18.0"
+    "ws": "^8.21.0"
   },
   "devDependencies": {
     "@aw-web-design/x-default-browser": "1.4.126",
@@ -524,7 +524,7 @@
     "glob": "^10.0.0",
     "globby": "^14.0.1",
     "jiti": "^1.21.6",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.2.0",
     "jsdoc-type-pratt-parser": "^4.0.0",
     "lazy-universal-dotenv": "^4.0.0",
     "leven": "^4.0.0",
